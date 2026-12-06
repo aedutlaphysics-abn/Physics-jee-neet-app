@@ -1,0 +1,6 @@
+{
+  "name": "Kinetix Physics — Curriculum Problem Solver",
+  "description": "Interactive NEET UG & JEE Main Physics Problem Solver with voice transcription, structured step-by-step derivations, curriculum explorer, formula sheets, and timed mock tests.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
